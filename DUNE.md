@@ -5,6 +5,10 @@
 - Separate `confirmed_deals` from `sourcing_candidates` (inferred/unverified EBITDA).
 - No conversational filler, no code comments in generated scripts, no ungrounded prose.
 
+## Two-Stage Pipeline
+1. Use Antigravity in VS Code to research candidate deals/companies and source URLs. Write the draft to `generated/digests/YYYY-MM-DD.json` using the `output.schema.json` shape. Treat retrieved evidence as source material; do not promote inferred EBITDA to verified.
+2. Run `python3 validate.py generated/digests/YYYY-MM-DD.json`. Only after it passes, run `python3 render.py generated/digests/YYYY-MM-DD.json` to write the matching Markdown newsletter. The renderer repeats validation before writing, so invalid drafts cannot produce a newsletter.
+
 ## Routing & Buckets
 - Region: Mid-Atlantic (incl. PA, NJ, DE, MD, VA, DC, NY).
 - Target floor: $10M+ trailing EBITDA (explicitly tag inferred estimates).
