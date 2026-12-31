@@ -30,17 +30,29 @@
     }
   },
   "$defs": {
-    "deal_record": {
-      "type": "object",
-      "required": ["company", "region", "source_url", "confidence", "ebitda_verified"],
-      "properties": {
-        "company": { "type": "string" },
-        "region": { "type": "string" },
-        "ebitda_estimate_usd": { "type": ["number", "null"] },
-        "ebitda_verified": { "type": "boolean" },
-        "confidence": { "type": "number", "minimum": 0, "maximum": 1 },
-        "source_url": { "type": "string", "format": "uri" }
-      }
+  "deal_record": {
+    "type": "object",
+    "required": ["company", "region", "published_date", "source_url", "confidence", "ebitda_verified"],
+    "properties": {
+      "company": { "type": "string" },
+      "region": { "type": "string" },
+      "published_date": { "type": "string", "format": "date" },
+      "ebitda_estimate_usd": { "type": ["number", "null"] },
+      "ev_estimate_usd": { "type": ["number", "null"] },
+      "ebitda_verified": { "type": "boolean" },
+      "confidence": { "type": "number", "minimum": 0, "maximum": 1 },
+      "executives": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": ["name", "title"],
+          "properties": {
+            "name": { "type": "string" },
+            "title": { "type": "string" }
+          }
+        }
+      },
+      "source_url": { "type": "string", "format": "uri" }
     }
   }
 }

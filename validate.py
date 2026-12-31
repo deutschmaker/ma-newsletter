@@ -2,6 +2,7 @@ import json
 import sys
 from pathlib import Path
 from jsonschema import Draft202012Validator, FormatChecker
+import re
 
 SCHEMA_PATH = Path("output.schema.json")
 QUARANTINE_DIR = Path("generated/quarantine")
@@ -48,3 +49,7 @@ if __name__ == "__main__":
         sys.exit(1)
     sys.exit(validate_digest(Path(sys.argv[1])))
 
+def normalize_company(name: str) -> str:
+    s = name.strip().lower()
+    s = re.sub(r'[,\s]+(l\.?l\.?c\.?|inc\.?|corp\.?|co\.?|ltd\.?)$', '', s).strip()
+    return re.sub(r'\s+', ' ', s)
