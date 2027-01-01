@@ -1,0 +1,232 @@
+{
+  "run_date": "2026-12-31",
+  "confirmed_deals": [
+    {
+      "company": "Hershey Creamery Company",
+      "region": "Harrisburg, PA",
+      "published_date": "2026-12-07",
+      "ebitda_estimate_usd": null,
+      "ev_estimate_usd": null,
+      "ebitda_verified": false,
+      "confidence": 0.95,
+      "executives": [],
+      "source_url": "https://www.businesswire.com/news/home/20261207104176/en/Hershey-Creamery-Company-Acquired-by-e2p-as-the-4th-Generation-Ice-Cream-Maker-Prepares-for-National-Growth"
+    },
+    {
+      "company": "Cornet Technology, Inc.",
+      "region": "Springfield, VA",
+      "published_date": "2026-12-21",
+      "ebitda_estimate_usd": null,
+      "ev_estimate_usd": null,
+      "ebitda_verified": false,
+      "confidence": 0.95,
+      "executives": [],
+      "source_url": "https://www.businesswire.com/news/home/20261221320491/en/Antenna-Research-Associates-Announces-Merger-with-Cornet-Technology-to-Extend-Its-Integrated-RF-Platform-From-Antenna-to-Network"
+    },
+    {
+      "company": "Foxtrot Professional Services",
+      "region": "Haymarket, VA",
+      "published_date": "2026-12-16",
+      "ebitda_estimate_usd": null,
+      "ev_estimate_usd": null,
+      "ebitda_verified": false,
+      "confidence": 0.95,
+      "executives": [
+        { "name": "Nicole Sanders", "title": "Co-Founder and Co-CEO" },
+        { "name": "Christine Williams", "title": "Co-Founder and Co-CEO" }
+      ],
+      "source_url": "https://www.prnewswire.com/news-releases/washington-harbour-partners-acquires-foxtrot-to-scale-mission-critical-ai-302968426.html"
+    },
+    {
+      "company": "Cool Breeze Heating & Air Conditioning",
+      "region": "Gaithersburg, MD",
+      "published_date": "2026-12-21",
+      "ebitda_estimate_usd": null,
+      "ev_estimate_usd": null,
+      "ebitda_verified": false,
+      "confidence": 0.92,
+      "executives": [],
+      "source_url": "https://www.prnewswire.com/news-releases/advantage-services-group-expands-mid-atlantic-footprint-with-acquisition-of-cool-breeze-302973095.html"
+    },
+    {
+      "company": "Home to Stay, Inc.",
+      "region": "Harrisburg, PA",
+      "published_date": "2026-12-22",
+      "ebitda_estimate_usd": null,
+      "ev_estimate_usd": null,
+      "ebitda_verified": false,
+      "confidence": 0.92,
+      "executives": [
+        { "name": "Patti Fife", "title": "Founder and President" }
+      ],
+      "source_url": "https://www.prnewswire.com/news-releases/care-options-for-kids-acquires-home-to-stay-expanding-home-nursing-for-adults-and-children-302972786.html"
+    },
+    {
+      "company": "MVN Associates",
+      "region": "New Jersey",
+      "published_date": "2026-12-18",
+      "ebitda_estimate_usd": null,
+      "ev_estimate_usd": null,
+      "ebitda_verified": false,
+      "confidence": 0.9,
+      "executives": [
+        { "name": "Dan D'Aquila", "title": "President" }
+      ],
+      "source_url": "https://www.privateequityinternational.com/avance-backed-lexxel-acquires-new-jersey-marine-infrastructure-specialist-mvn-associates/"
+    },
+    {
+      "company": "Manhattan Welding",
+      "region": "Hillside, NJ",
+      "published_date": "2026-12-03",
+      "ebitda_estimate_usd": null,
+      "ev_estimate_usd": null,
+      "ebitda_verified": false,
+      "confidence": 0.95,
+      "executives": [],
+      "source_url": "https://www.prnewswire.com/news-releases/thermogenics-expands-into-new-jersey-with-acquisition-of-manhattan-welding-302954521.html"
+    },
+    {
+      "company": "P. Judge & Sons Trucking",
+      "region": "Newark, NJ",
+      "published_date": "2026-12-02",
+      "ebitda_estimate_usd": null,
+      "ev_estimate_usd": null,
+      "ebitda_verified": false,
+      "confidence": 0.95,
+      "executives": [],
+      "source_url": "https://www.businesswire.com/news/home/20261202426989/en/East-Coast-Warehouse-Distribution-Acquires-Assets-of-P.-Judge-Sons-Trucking-and-Port-Elizabeth-Terminal-Warehouse-Corp"
+    },
+    {
+      "company": "HMP Global",
+      "region": "Malvern, PA",
+      "published_date": "2026-11-19",
+      "ebitda_estimate_usd": null,
+      "ev_estimate_usd": null,
+      "ebitda_verified": false,
+      "confidence": 0.95,
+      "executives": [
+        { "name": "Jeff Hennessy Sr.", "title": "CEO" }
+      ],
+      "source_url": "https://www.prnewswire.com/news-releases/hmp-global-enters-into-definitive-agreement-to-be-acquired-by-tjc-302945592.html"
+    },
+    {
+      "company": "Mission Critical Partners",
+      "region": "State College, PA",
+      "published_date": "2026-11-19",
+      "ebitda_estimate_usd": null,
+      "ev_estimate_usd": null,
+      "ebitda_verified": false,
+      "confidence": 0.95,
+      "executives": [],
+      "source_url": "https://renovuscapital.com/xfact-and-mission-critical-partners-merge-to-bring-expanded-consulting-and-managed-services-to-public-sector-clients/"
+    },
+    {
+      "company": "Kutztown Foundry & Machine",
+      "region": "Kutztown, PA",
+      "published_date": "2026-11-16",
+      "ebitda_estimate_usd": null,
+      "ev_estimate_usd": null,
+      "ebitda_verified": false,
+      "confidence": 0.95,
+      "executives": [],
+      "source_url": "https://www.prnewswire.com/news-releases/hadrian-acquires-kutztown-foundry--machine-plans-300-million-investment-to-expand-americas-submarine-production-capacity-302939809.html"
+    },
+    {
+      "company": "AES Consulting Engineers",
+      "region": "Williamsburg, VA",
+      "published_date": "2026-12-04",
+      "ebitda_estimate_usd": null,
+      "ev_estimate_usd": null,
+      "ebitda_verified": false,
+      "confidence": 0.9,
+      "executives": [],
+      "source_url": "https://wydaily.com/latest/local/2026/12/04/aes-consulting-engineers-acquired-by-national-engineering-firm/"
+    },
+    {
+      "company": "Lyneer Staffing Solutions",
+      "region": "Ewing, NJ",
+      "published_date": "2026-12-16",
+      "ebitda_estimate_usd": null,
+      "ev_estimate_usd": null,
+      "ebitda_verified": false,
+      "confidence": 0.9,
+      "executives": [],
+      "source_url": "https://www.staffingindustry.com/editorial/industrial-staffing-report/rynlo-staffing-solutions-acquires-circle8-s-lyneer-staffing-business"
+    },
+    {
+      "company": "Ludwig Business Consultants",
+      "region": "North Wales, PA",
+      "published_date": "2026-11-19",
+      "ebitda_estimate_usd": null,
+      "ev_estimate_usd": null,
+      "ebitda_verified": false,
+      "confidence": 0.9,
+      "executives": [
+        { "name": "Phyllis Ludwig", "title": "Founder" }
+      ],
+      "source_url": "https://www.stephanoslack.com/resources/stephano-slack-announces-acquisition-of-ludwig-business-consultants-cas-practice"
+    }
+  ],
+  "sourcing_candidates": [
+    {
+      "company": "Arcfield",
+      "region": "Chantilly, VA",
+      "published_date": "2026-12-28",
+      "ebitda_estimate_usd": null,
+      "ev_estimate_usd": null,
+      "ebitda_verified": false,
+      "confidence": 0.85,
+      "executives": [],
+      "source_url": "https://www.govconwire.com/articles/arcfield-112m-nrl-high-performance-computing-rd-contract"
+    },
+    {
+      "company": "Precise Systems",
+      "region": "Lexington Park, MD",
+      "published_date": "2026-12-23",
+      "ebitda_estimate_usd": null,
+      "ev_estimate_usd": null,
+      "ebitda_verified": false,
+      "confidence": 0.85,
+      "executives": [],
+      "source_url": "https://www.govconwire.com/articles/precise-systems-navair-acquisition-management-system-contract"
+    },
+    {
+      "company": "The Whiting-Turner Contracting Company",
+      "region": "Baltimore, MD",
+      "published_date": "2026-12-18",
+      "ebitda_estimate_usd": null,
+      "ev_estimate_usd": null,
+      "ebitda_verified": false,
+      "confidence": 0.8,
+      "executives": [],
+      "source_url": "https://www.tenderalpha.com/blog/g2b-sales-pulse-14-18-december-2026/"
+    },
+    {
+      "company": "East Coast Warehouse & Distribution",
+      "region": "Elizabeth, NJ",
+      "published_date": "2026-12-02",
+      "ebitda_estimate_usd": null,
+      "ev_estimate_usd": null,
+      "ebitda_verified": false,
+      "confidence": 0.85,
+      "executives": [
+        { "name": "Tyler Mitchell", "title": "President" }
+      ],
+      "source_url": "https://www.privateequityinternational.com/equity-group-investments-backed-east-coast-warehouse-acquires-p-judge-trucking-assets/"
+    },
+    {
+      "company": "Hovione",
+      "region": "East Windsor, NJ",
+      "published_date": "2026-12-07",
+      "ebitda_estimate_usd": null,
+      "ev_estimate_usd": null,
+      "ebitda_verified": false,
+      "confidence": 0.75,
+      "executives": [
+        { "name": "David Basile", "title": "Vice President Technical Operations, Americas" }
+      ],
+      "source_url": "https://www.hovione.com/press-room/press-clipping/2026-new-jersey-businesses-power-list"
+    }
+  ],
+  "quarantined_items": []
+}
